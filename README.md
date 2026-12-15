@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 352 | 34 |
+| 355 | 34 |
 
 ---
 
@@ -14,12 +14,12 @@
 
 - [*special](#special) (6)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (88)
+- [Uncategorized](#uncategorized) (90)
 - [binary search](#binary-search) (29)
 - [bitmasks](#bitmasks) (22)
 - [brute force](#brute-force) (58)
 - [chinese remainder theorem](#chinese-remainder-theorem) (3)
-- [combinatorics](#combinatorics) (22)
+- [combinatorics](#combinatorics) (23)
 - [communication](#communication) (1)
 - [constructive algorithms](#constructive-algorithms) (57)
 - [data structures](#data-structures) (37)
@@ -36,7 +36,7 @@
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (47)
 - [interactive](#interactive) (3)
-- [math](#math) (128)
+- [math](#math) (129)
 - [matrices](#matrices) (1)
 - [number theory](#number-theory) (56)
 - [probabilities](#probabilities) (4)
@@ -147,6 +147,7 @@
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.cpp) |
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.cpp) |
 | 2292D | [Unexpected Precipitation](https://codeforces.com/contest/2292/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2292/D%20-%20Unexpected%20Precipitation/solution.cpp) |
+| 2293B | [Divisibility and XOR](https://codeforces.com/contest/2293/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2293/B%20-%20Divisibility%20and%20XOR/solution.cpp) |
 | 2293C | [Suitable Pairs](https://codeforces.com/contest/2293/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2293/C%20-%20Suitable%20Pairs/solution.cpp) |
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
@@ -157,6 +158,7 @@
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.cpp) |
 | 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2295/E%20-%20Division%20Path/solution.cpp) |
 | 2296D | [DevOps Best Practices 2](https://codeforces.com/contest/2296/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2296/D%20-%20DevOps%20Best%20Practices%202/solution.cpp) |
+| 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
 | 103373B | [Aliquot Sum](https://codeforces.com/contest/103373/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/103373/B%20-%20Aliquot%20Sum/solution.cpp) |
 
 ### binary search
@@ -317,6 +319,7 @@
 | 2246C | [0mar and Alternating Sums](https://codeforces.com/contest/2246/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2246/C%20-%200mar%20and%20Alternating%20Sums/solution.cpp) |
 | 2276D | [Caveman](https://codeforces.com/contest/2276/problem/D) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2276/D%20-%20Caveman/solution.cpp) |
 | 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
+| 2293D | [Weight of All Permutations](https://codeforces.com/contest/2293/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2293/D%20-%20Weight%20of%20All%20Permutations/solution.cpp) |
 
 ### communication
 
@@ -913,6 +916,7 @@
 | 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.cpp) |
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/E%20-%20Avalanche/solution.cpp) |
 | 2290G1 | [Lakeside Trail (Easy Version)](https://codeforces.com/contest/2290/problem/G1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G1%20-%20Lakeside%20Trail%20(Easy%20Version)/solution.cpp) |
+| 2293D | [Weight of All Permutations](https://codeforces.com/contest/2293/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2293/D%20-%20Weight%20of%20All%20Permutations/solution.cpp) |
 
 ### matrices
 
