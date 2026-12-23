@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 358 | 34 |
+| 360 | 34 |
 
 ---
 
@@ -14,14 +14,14 @@
 
 - [*special](#special) (6)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (91)
+- [Uncategorized](#uncategorized) (92)
 - [binary search](#binary-search) (30)
 - [bitmasks](#bitmasks) (22)
 - [brute force](#brute-force) (58)
 - [chinese remainder theorem](#chinese-remainder-theorem) (3)
 - [combinatorics](#combinatorics) (25)
 - [communication](#communication) (1)
-- [constructive algorithms](#constructive-algorithms) (57)
+- [constructive algorithms](#constructive-algorithms) (58)
 - [data structures](#data-structures) (39)
 - [dfs and similar](#dfs-and-similar) (20)
 - [divide and conquer](#divide-and-conquer) (2)
@@ -36,7 +36,7 @@
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (48)
 - [interactive](#interactive) (3)
-- [math](#math) (131)
+- [math](#math) (132)
 - [matrices](#matrices) (1)
 - [number theory](#number-theory) (56)
 - [probabilities](#probabilities) (4)
@@ -160,6 +160,7 @@
 | 2296D | [DevOps Best Practices 2](https://codeforces.com/contest/2296/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2296/D%20-%20DevOps%20Best%20Practices%202/solution.cpp) |
 | 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
 | 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
+| 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 | 103373B | [Aliquot Sum](https://codeforces.com/contest/103373/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/103373/B%20-%20Aliquot%20Sum/solution.cpp) |
 
 ### binary search
@@ -392,6 +393,7 @@
 | 2283D | [Black, Gray and White](https://codeforces.com/contest/2283/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2283/D%20-%20Black%2C%20Gray%20and%20White/solution.cpp) |
 | 2284C1 | [Disgusting + GCD (Constructive Version)](https://codeforces.com/contest/2284/problem/C1) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C1%20-%20Disgusting%20%2B%20GCD%20(Constructive%20Version)/solution.cpp) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 
 ### data structures
 
@@ -927,6 +929,7 @@
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/E%20-%20Avalanche/solution.cpp) |
 | 2290G1 | [Lakeside Trail (Easy Version)](https://codeforces.com/contest/2290/problem/G1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G1%20-%20Lakeside%20Trail%20(Easy%20Version)/solution.cpp) |
 | 2293D | [Weight of All Permutations](https://codeforces.com/contest/2293/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2293/D%20-%20Weight%20of%20All%20Permutations/solution.cpp) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 
 ### matrices
 
