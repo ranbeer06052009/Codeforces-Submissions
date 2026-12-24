@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 362 | 34 |
+| 363 | 34 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [*special](#special) (6)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (94)
+- [Uncategorized](#uncategorized) (95)
 - [binary search](#binary-search) (30)
 - [bitmasks](#bitmasks) (22)
 - [brute force](#brute-force) (58)
@@ -163,6 +163,7 @@
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 | 2304E | [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/E%20-%20One-Step%20Shuffle/solution.cpp) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 | 103373B | [Aliquot Sum](https://codeforces.com/contest/103373/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/103373/B%20-%20Aliquot%20Sum/solution.cpp) |
 
 ### binary search
