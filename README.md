@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 368 | 34 |
+| 369 | 34 |
 
 ---
 
@@ -36,9 +36,9 @@
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (48)
 - [interactive](#interactive) (3)
-- [math](#math) (134)
+- [math](#math) (135)
 - [matrices](#matrices) (1)
-- [number theory](#number-theory) (56)
+- [number theory](#number-theory) (57)
 - [probabilities](#probabilities) (4)
 - [shortest paths](#shortest-paths) (5)
 - [sortings](#sortings) (40)
@@ -942,6 +942,7 @@
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/E%20-%20Avalanche/solution.cpp) |
 | 2290G1 | [Lakeside Trail (Easy Version)](https://codeforces.com/contest/2290/problem/G1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G1%20-%20Lakeside%20Trail%20(Easy%20Version)/solution.cpp) |
 | 2293D | [Weight of All Permutations](https://codeforces.com/contest/2293/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2293/D%20-%20Weight%20of%20All%20Permutations/solution.cpp) |
+| 2297D1 | [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2297/D1%20-%20Add%20and%20Protect%20(easy%20version)/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 
 ### matrices
@@ -1010,6 +1011,7 @@
 | 2284C1 | [Disgusting + GCD (Constructive Version)](https://codeforces.com/contest/2284/problem/C1) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C1%20-%20Disgusting%20%2B%20GCD%20(Constructive%20Version)/solution.cpp) |
 | 2284C2 | [Disgusting + GCD (Checker Version)](https://codeforces.com/contest/2284/problem/C2) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C2%20-%20Disgusting%20%2B%20GCD%20(Checker%20Version)/solution.cpp) |
 | 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.cpp) |
+| 2297D1 | [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2297/D1%20-%20Add%20and%20Protect%20(easy%20version)/solution.cpp) |
 
 ### probabilities
 
