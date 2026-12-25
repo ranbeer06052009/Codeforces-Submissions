@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 367 | 34 |
+| 368 | 34 |
 
 ---
 
@@ -22,17 +22,17 @@
 - [combinatorics](#combinatorics) (25)
 - [communication](#communication) (1)
 - [constructive algorithms](#constructive-algorithms) (58)
-- [data structures](#data-structures) (40)
+- [data structures](#data-structures) (41)
 - [dfs and similar](#dfs-and-similar) (20)
 - [divide and conquer](#divide-and-conquer) (2)
-- [dp](#dp) (59)
+- [dp](#dp) (60)
 - [dsu](#dsu) (9)
 - [flows](#flows) (1)
 - [games](#games) (9)
 - [geometry](#geometry) (5)
 - [graph matchings](#graph-matchings) (1)
 - [graphs](#graphs) (14)
-- [greedy](#greedy) (116)
+- [greedy](#greedy) (117)
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (48)
 - [interactive](#interactive) (3)
@@ -445,6 +445,7 @@
 | 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.cpp) |
 | 2285D | [Reverse Partition](https://codeforces.com/contest/2285/problem/D) | 1800 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2285/D%20-%20Reverse%20Partition/solution.cpp) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.cpp) |
+| 2305F | [Tour Guides](https://codeforces.com/contest/2305/problem/F) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2305/F%20-%20Tour%20Guides/solution.cpp) |
 
 ### dfs and similar
 
@@ -541,6 +542,7 @@
 | 2284C1 | [Disgusting + GCD (Constructive Version)](https://codeforces.com/contest/2284/problem/C1) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C1%20-%20Disgusting%20%2B%20GCD%20(Constructive%20Version)/solution.cpp) |
 | 2284C2 | [Disgusting + GCD (Checker Version)](https://codeforces.com/contest/2284/problem/C2) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C2%20-%20Disgusting%20%2B%20GCD%20(Checker%20Version)/solution.cpp) |
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/E%20-%20Avalanche/solution.cpp) |
+| 2305F | [Tour Guides](https://codeforces.com/contest/2305/problem/F) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2305/F%20-%20Tour%20Guides/solution.cpp) |
 
 ### dsu
 
@@ -731,6 +733,7 @@
 | 2284C2 | [Disgusting + GCD (Checker Version)](https://codeforces.com/contest/2284/problem/C2) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C2%20-%20Disgusting%20%2B%20GCD%20(Checker%20Version)/solution.cpp) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.cpp) |
+| 2305F | [Tour Guides](https://codeforces.com/contest/2305/problem/F) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2305/F%20-%20Tour%20Guides/solution.cpp) |
 
 ### hashing
 
