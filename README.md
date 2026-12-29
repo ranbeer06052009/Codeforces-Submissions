@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 378 | 34 |
+| 379 | 34 |
 
 ---
 
@@ -15,7 +15,7 @@
 - [*special](#special) (6)
 - [2-sat](#2-sat) (1)
 - [Uncategorized](#uncategorized) (102)
-- [binary search](#binary-search) (32)
+- [binary search](#binary-search) (33)
 - [bitmasks](#bitmasks) (23)
 - [brute force](#brute-force) (60)
 - [chinese remainder theorem](#chinese-remainder-theorem) (3)
@@ -25,18 +25,18 @@
 - [data structures](#data-structures) (41)
 - [dfs and similar](#dfs-and-similar) (21)
 - [divide and conquer](#divide-and-conquer) (2)
-- [dp](#dp) (61)
+- [dp](#dp) (62)
 - [dsu](#dsu) (9)
 - [flows](#flows) (1)
 - [games](#games) (9)
 - [geometry](#geometry) (5)
 - [graph matchings](#graph-matchings) (1)
 - [graphs](#graphs) (14)
-- [greedy](#greedy) (121)
+- [greedy](#greedy) (122)
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (48)
 - [interactive](#interactive) (3)
-- [math](#math) (135)
+- [math](#math) (136)
 - [matrices](#matrices) (1)
 - [number theory](#number-theory) (57)
 - [probabilities](#probabilities) (4)
@@ -209,6 +209,7 @@
 | 2277D1 | [Number Operating (Easy Version)](https://codeforces.com/contest/2277/problem/D1) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2277/D1%20-%20Number%20Operating%20(Easy%20Version)/solution.cpp) |
 | 2285D | [Reverse Partition](https://codeforces.com/contest/2285/problem/D) | 1800 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2285/D%20-%20Reverse%20Partition/solution.cpp) |
 | 2290G1 | [Lakeside Trail (Easy Version)](https://codeforces.com/contest/2290/problem/G1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G1%20-%20Lakeside%20Trail%20(Easy%20Version)/solution.cpp) |
+| 2290G2 | [Lakeside Trail (Hard Version)](https://codeforces.com/contest/2290/problem/G2) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G2%20-%20Lakeside%20Trail%20(Hard%20Version)/solution.cpp) |
 
 ### bitmasks
 
@@ -553,6 +554,7 @@
 | 2284C1 | [Disgusting + GCD (Constructive Version)](https://codeforces.com/contest/2284/problem/C1) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C1%20-%20Disgusting%20%2B%20GCD%20(Constructive%20Version)/solution.cpp) |
 | 2284C2 | [Disgusting + GCD (Checker Version)](https://codeforces.com/contest/2284/problem/C2) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C2%20-%20Disgusting%20%2B%20GCD%20(Checker%20Version)/solution.cpp) |
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/E%20-%20Avalanche/solution.cpp) |
+| 2290G2 | [Lakeside Trail (Hard Version)](https://codeforces.com/contest/2290/problem/G2) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G2%20-%20Lakeside%20Trail%20(Hard%20Version)/solution.cpp) |
 | 2305F | [Tour Guides](https://codeforces.com/contest/2305/problem/F) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2305/F%20-%20Tour%20Guides/solution.cpp) |
 
 ### dsu
@@ -748,6 +750,7 @@
 | 2284C2 | [Disgusting + GCD (Checker Version)](https://codeforces.com/contest/2284/problem/C2) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2284/C2%20-%20Disgusting%20%2B%20GCD%20(Checker%20Version)/solution.cpp) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.cpp) |
+| 2290G2 | [Lakeside Trail (Hard Version)](https://codeforces.com/contest/2290/problem/G2) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G2%20-%20Lakeside%20Trail%20(Hard%20Version)/solution.cpp) |
 | 2305F | [Tour Guides](https://codeforces.com/contest/2305/problem/F) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2305/F%20-%20Tour%20Guides/solution.cpp) |
 
 ### hashing
@@ -956,6 +959,7 @@
 | 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.cpp) |
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/E%20-%20Avalanche/solution.cpp) |
 | 2290G1 | [Lakeside Trail (Easy Version)](https://codeforces.com/contest/2290/problem/G1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G1%20-%20Lakeside%20Trail%20(Easy%20Version)/solution.cpp) |
+| 2290G2 | [Lakeside Trail (Hard Version)](https://codeforces.com/contest/2290/problem/G2) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2290/G2%20-%20Lakeside%20Trail%20(Hard%20Version)/solution.cpp) |
 | 2293D | [Weight of All Permutations](https://codeforces.com/contest/2293/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2293/D%20-%20Weight%20of%20All%20Permutations/solution.cpp) |
 | 2297D1 | [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2297/D1%20-%20Add%20and%20Protect%20(easy%20version)/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/ranbeer06052009/Codeforces-Submissions/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
